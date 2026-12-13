@@ -22,7 +22,6 @@
   <img src="https://img.shields.io/badge/python-3.8+-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/selenium-4.15+-43B02A?style=for-the-badge&logo=selenium&logoColor=white" />
   <img src="https://img.shields.io/badge/platforms-5-FF6B6B?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/license-MIT-green?style=for-the-badge" />
   <a href="https://github.com/sponsors/RayeesYousufGenAi"><img src="https://img.shields.io/badge/Sponsor-💖-ff69b4?style=for-the-badge&logo=github" /></a>
 </p>
 
@@ -234,21 +233,6 @@ After each session, the bot creates:
 
 ---
 
-## 💖 Sponsors & Support
-
-Building and maintaining this multi-platform job application automation bot requires significant time, reverse-engineering, and effort. If this bot has helped you automate your job search and land interviews, please consider supporting the development!
-
-<p align="center">
-  <a href="https://github.com/sponsors/RayeesYousufGenAi">
-    <img src="https://img.shields.io/badge/Sponsor_Me_On_GitHub-💖-ff69b4?style=for-the-badge&logo=github" />
-  </a>
-  <a href="https://paypal.me/rayeesyousuf">
-    <img src="https://img.shields.io/badge/Donate_via_PayPal-💳-00457C?style=for-the-badge&logo=paypal" />
-  </a>
-</p>
-
----
-
 ## 🤝 <a id="contributing"></a>Contributing
 
 Contributions are welcome! Here are some ways to help:
@@ -266,15 +250,3 @@ pip install -r requirements.txt
 cp config.example.py config.py
 # Edit config.py with your test credentials
 ```
-
----
-
-## 📜 License
-
-This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
-
----
-
-<p align="center">
-  <strong>⭐ Star this repo if it helped you land interviews!</strong>
-</p>
