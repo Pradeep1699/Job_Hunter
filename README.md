@@ -14,7 +14,6 @@
   <a href="#quick-start">Quick Start</a> •
   <a href="#configuration">Configuration</a> •
   <a href="#architecture">Architecture</a> •
-  <a href="#sponsors--support">Sponsor</a> •
   <a href="#contributing">Contributing</a>
 </p>
 
@@ -22,7 +21,6 @@
   <img src="https://img.shields.io/badge/python-3.8+-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/selenium-4.15+-43B02A?style=for-the-badge&logo=selenium&logoColor=white" />
   <img src="https://img.shields.io/badge/platforms-5-FF6B6B?style=for-the-badge" />
-  <a href="https://github.com/sponsors/RayeesYousufGenAi"><img src="https://img.shields.io/badge/Sponsor-💖-ff69b4?style=for-the-badge&logo=github" /></a>
 </p>
 
 ---
