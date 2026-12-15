@@ -14,7 +14,7 @@ log = logging.getLogger(__name__)
 
 def print_banner():
     print("==============================================================")
-    print("      MULTI-PLATFORM JOB APPLY BOT — Rayees Yousuf")
+    print("      MULTI-PLATFORM JOB APPLY BOT — Pradeep")
     print("==============================================================")
     print("1. LinkedIn Bot")
     print("2. Indeed Bot")
