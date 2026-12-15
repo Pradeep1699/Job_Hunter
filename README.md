@@ -76,7 +76,7 @@ A **Selenium-based automation bot** that applies to jobs on **5 major platforms*
 ### 1. Clone & Install
 
 ```bash
-git clone https://github.com/RayeesYousufGenAi/multi-platform-job-apply-bot.git
+git clone https://github.com/Pradeep1699/Job_Hunter.git
 cd multi-platform-job-apply-bot
 
 pip install -r requirements.txt
@@ -242,7 +242,7 @@ Contributions are welcome! Here are some ways to help:
 ### Development Setup
 
 ```bash
-git clone https://github.com/RayeesYousufGenAi/multi-platform-job-apply-bot.git
+git clone https://github.com/Pradeep1699/Job_Hunter.git
 cd multi-platform-job-apply-bot
 pip install -r requirements.txt
 cp config.example.py config.py
